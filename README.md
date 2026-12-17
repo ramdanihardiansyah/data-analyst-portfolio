@@ -1,7 +1,7 @@
 # Data Analyst Portfolio
 
 ## About Me
-Hi, I'm [Your Name], an aspiring data analyst based in [City].
+Hi, I'm Ramdani Hardiansyah, an aspiring data analyst based in Garut.
 I am currently building my skills in SQL, Python, and Excel
 through a 12-week project-based learning program.
 
@@ -18,5 +18,5 @@ To become a junior data analyst by completing 5 end-to-end projects.
 Projects will be added here as I complete them.
 
 ## Contact
-- LinkedIn: 
+- LinkedIn: in/ramdani-hardiansyah-b89668264
 - Email: ramdani8hardiansyah@gmail.com
